@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Moved to www.lucafehlings.eu</title>
+  <link rel="canonical" href="https://www.lucafehlings.eu/">
+  <meta http-equiv="refresh" content="0; url=https://www.lucafehlings.eu/">
+  <script>
+    (function () {
+      var p = window.location.pathname.toLowerCase();
+      var target = "https://www.lucafehlings.eu/";
+      if (p.indexOf("/papers") === 0 || p.indexOf("/publications") === 0) {
+        target = "https://www.lucafehlings.eu/publications/";
+      } else if (p.indexOf("/cv") === 0) {
+        target = "https://www.lucafehlings.eu/cv/";
+      } else if (p.indexOf("/blog") === 0 || p.indexOf("/writing") === 0) {
+        target = "https://www.lucafehlings.eu/writing/";
+      }
+      window.location.replace(target);
+    })();
+  </script>
+</head>
+<body>
+  <p>This website has moved to <a href="https://www.lucafehlings.eu/">https://www.lucafehlings.eu/</a>.</p>
+</body>
+</html>
